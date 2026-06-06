@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATHARVA KHANDELWAL - Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "inverse-surface": "#fddbd3",
+                "surface": "#1f0f0b",
+                "on-secondary-fixed-variant": "#474646",
+                "secondary-fixed": "#e5e2e1",
+                "on-surface": "#fddbd3",
+                "background": "#1f0f0b",
+                "tertiary-fixed": "#e2e2e2",
+                "outline-variant": "#5d4038",
+                "error": "#ffb4ab",
+                "on-secondary": "#313030",
+                "on-secondary-fixed": "#1c1b1b",
+                "on-tertiary-container": "#282a2a",
+                "primary-fixed-dim": "#ffb5a0",
+                "inverse-on-surface": "#402c26",
+                "tertiary-container": "#909191",
+                "secondary": "#c8c6c5",
+                "on-surface-variant": "#e7bdb2",
+                "on-secondary-container": "#bab8b7",
+                "tertiary-fixed-dim": "#c6c6c7",
+                "surface-container-highest": "#44302a",
+                "secondary-container": "#4a4949",
+                "error-container": "#93000a",
+                "on-error": "#690005",
+                "surface-container-lowest": "#190a06",
+                "on-tertiary": "#2f3131",
+                "tertiary": "#c6c6c7",
+                "surface-container-high": "#392520",
+                "surface-dim": "#1f0f0b",
+                "secondary-fixed-dim": "#c8c6c5",
+                "primary-container": "#ff5625",
+                "primary": "#ffb5a0",
+                "on-tertiary-fixed": "#1a1c1c",
+                "on-background": "#fddbd3",
+                "surface-container-low": "#291712",
+                "surface-bright": "#49342f",
+                "surface-tint": "#ffb5a0",
+                "surface-container": "#2d1b16",
+                "on-tertiary-fixed-variant": "#454747",
+                "inverse-primary": "#b12d00",
+                "on-error-container": "#ffdad6",
+                "primary-fixed": "#ffdbd1",
+                "on-primary-container": "#541100",
+                "outline": "#ad887e",
+                "on-primary": "#601400",
+                "on-primary-fixed-variant": "#872000",
+                "on-primary-fixed": "#3b0900",
+                "surface-variant": "#44302a"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "margin-mobile": "20px",
+                "margin-desktop": "64px",
+                "unit": "8px",
+                "shadow-offset": "6px",
+                "gutter": "24px"
+        },
+        "fontFamily": {
+                "headline-md": [
+                        "Bebas Neue"
+                ],
+                "caption": [
+                        "Work Sans"
+                ],
+                "label-lg": [
+                        "Bebas Neue"
+                ],
+                "headline-lg-mobile": [
+                        "Bebas Neue"
+                ],
+                "body-lg": [
+                        "Work Sans"
+                ],
+                "headline-lg": [
+                        "Bebas Neue"
+                ],
+                "display": [
+                        "Bebas Neue"
+                ],
+                "body-md": [
+                        "Work Sans"
+                ]
+        },
+        "fontSize": {
+                "headline-md": [
+                        "48px",
+                        {
+                                "lineHeight": "44px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "caption": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-lg": [
+                        "24px",
+                        {
+                                "lineHeight": "24px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "56px",
+                        {
+                                "lineHeight": "52px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "80px",
+                        {
+                                "lineHeight": "72px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display": [
+                        "120px",
+                        {
+                                "lineHeight": "100px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "500"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        flow-art { display: block; overflow-x: hidden; }
+        flow-section { display: block; position: relative; }
+        .torn-paper-top {
+            position: absolute; top: -20px; left: 0; width: 100%; height: 80px;
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-i5toArTXZbdQmrxlyc60Ye1XaxxNxR4FnnLvk3rzLdDvZgH5OzybeRUnMCyuv_ymQWohQgMHCEqulivaR9GVSAFUJj6AG4E89ANPplTTCb2r2DIXUhriH78ORl4n6uTTKZK7kpeoXDYY9c0tbjV-hWoM65BdAV5uQyDLhZHmGzAaXLziIyPHZ5VfM_F8xbUU9DMnpx34qi9tTvKe-82GwUXq5z7C-nCKOqnxKth9ZqY7fJVRarzAKvJ8yOStC4PoIZQVjM52HJIB');
+            background-size: cover; background-position: bottom; z-index: 30; transform: rotate(180deg); opacity: 0.9; mix-blend-mode: hard-light;
+        }
+        .torn-paper-bottom {
+            position: absolute; bottom: -20px; left: 0; width: 100%; height: 80px;
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-i5toArTXZbdQmrxlyc60Ye1XaxxNxR4FnnLvk3rzLdDvZgH5OzybeRUnMCyuv_ymQWohQgMHCEqulivaR9GVSAFUJj6AG4E89ANPplTTCb2r2DIXUhriH78ORl4n6uTTKZK7kpeoXDYY9c0tbjV-hWoM65BdAV5uQyDLhZHmGzAaXLziIyPHZ5VfM_F8xbUU9DMnpx34qi9tTvKe-82GwUXq5z7C-nCKOqnxKth9ZqY7fJVRarzAKvJ8yOStC4PoIZQVjM52HJIB');
+            background-size: cover; background-position: center; z-index: 30; opacity: 0.9; mix-blend-mode: hard-light;
+        }
+        .paper-texture {
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBK2ddwAxw-nPR7o44CcKyVdI5P9dNhH7Vc4Zl43vc0UBBnGZ3cvEfCJPXdZoC_Q_6CtZZui1shJBAm9SUlS88BfLKa8DrsotPi6_vKBIzol9nb0CQlDqLQVYG8wYeDYxtdYnIB4jbY_r8GNdLJ-Pzt3-x6eZQ1l5VKr9glBZ-4EbInkijL-A0ebN4JcR7USMO500os1YKRqAu4oAPhyKYdmYwRzaU7y4LjcHL2rZaNbMXJKgfPiZK4hO96zTaiR22tREf_WmS8qk-9');
+            background-size: cover;
+            background-attachment: fixed;
+            background-blend-mode: multiply;
+        }
+        .crumpled-texture {
+             background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBK2ddwAxw-nPR7o44CcKyVdI5P9dNhH7Vc4Zl43vc0UBBnGZ3cvEfCJPXdZoC_Q_6CtZZui1shJBAm9SUlS88BfLKa8DrsotPi6_vKBIzol9nb0CQlDqLQVYG8wYeDYxtdYnIB4jbY_r8GNdLJ-Pzt3-x6eZQ1l5VKr9glBZ-4EbInkijL-A0ebN4JcR7USMO500os1YKRqAu4oAPhyKYdmYwRzaU7y4LjcHL2rZaNbMXJKgfPiZK4hO96zTaiR22tREf_WmS8qk-9');
+             background-size: cover;
+             background-attachment: fixed;
+             background-blend-mode: multiply;
+        }
+        .brutal-shadow { box-shadow: 10px 10px 0px 0px #000000; }
+        .brutal-shadow-white { box-shadow: 10px 10px 0px 0px #ffffff; }
+        .tape {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(2px);
+            border: 1px solid rgba(255,255,255,0.8);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+            z-index: 20;
+        }
+        .heavy-ink-text {
+            text-shadow: 4px 4px 0px #000;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-container selection:text-white bg-zinc-900">
+<flow-art id="main-flow">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 bg-white crumpled-texture border-b-8 border-black shadow-[10px_10px_0px_0px_#000000]">
+<div class="font-display text-[48px] md:text-[80px] text-black transform leading-none">ATHARVA</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-black underline decoration-4 underline-offset-4 hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:scale-95 transition-transform" href="#home">WORK</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-zinc-600 hover:text-black transition-colors hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:scale-95 transition-transform" href="#experience">EXPERIENCE</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-zinc-600 hover:text-black transition-colors hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:scale-95 transition-transform" href="#projects">PROJECTS</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-zinc-600 hover:text-black transition-colors hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:scale-95 transition-transform" href="#contact">CONTACT</a>
+</div>
+</nav>
+<!-- Section 1: Hero -->
+<flow-section id="home" class="gsap-panel min-h-screen bg-black flex items-center pt-32 pb-16 px-margin-mobile md:px-margin-desktop relative overflow-hidden z-10 crumpled-texture">
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white to-transparent mix-blend-overlay"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center w-full z-10 pt-16">
+<div class="flex flex-col items-start gap-6 relative">
+<div class="bg-white text-black border-4 border-black transform -rotate-3 p-4 brutal-shadow z-20 absolute -top-16 left-0 md:-left-8 crumpled-texture">
+<span class="font-label-lg text-label-lg font-bold uppercase tracking-widest">FULL-STACK DEVELOPER</span>
+</div>
+<h1 class="font-display text-[72px] md:text-[180px] text-white leading-[0.8] tracking-tighter uppercase break-words pt-12 relative z-10 drop-shadow-[8px_8px_0_#ff5625]">
+                    ATHARVA<br/>KHANDELWAL
+                </h1>
+<p class="font-body-lg text-body-lg text-white max-w-lg mt-8 border-l-8 border-primary-container pl-6 bg-black/50 p-4">
+                    Architecting chaos into scalable digital solutions. Code heavy, theory light. Building the next generation of web infrastructure.
+                </p>
+</div>
+<div class="flex justify-center mt-12 md:mt-0 w-full">
+<div class="relative inline-block">
+<div class="tape w-40 h-10 -top-4 -right-6 md:-right-10 rotate-[15deg] z-30"></div>
+<div class="tape w-32 h-8 -bottom-4 -left-6 md:-left-10 rotate-[-25deg] z-30"></div>
+<img alt="Atharva Khandelwal Portrait" class="w-full max-w-[400px] aspect-[3/4] object-cover border-8 border-white brutal-shadow-white transform rotate-3 grayscale contrast-150 hover:grayscale-0 transition-all duration-500 relative z-20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg2fB54doOHY-Uncs6NCh-bP9v5IQSJaiNJDLoaUSiYmY6IB0OiFk_WggaUpYQEXRdjxUIpvGtfcjV1FPAN01LK2bnjvWb7xwKRIgXemQqkOBM_wQYhF4ix4ET12KUuLZJKta-fiVd7XAHllrqH-Ta7NAbHCzZqPhDH2bXODaikSvVCp111YuHfvN3tVzt-DhQtIMLOK_fPWJ2tGluowameMeEgN7QIAj5xjDTKgn-iMq992UYkK-e-30MriKORRQ_axCNErYSoeCm"/>
+</div>
+</div>
+</div>
+<div class="torn-paper-bottom"></div>
+</flow-section>
+<!-- Section 2: About / Experience -->
+<flow-section id="experience" class="gsap-panel bg-white text-black py-40 px-margin-mobile md:px-margin-desktop relative z-20 crumpled-texture -mt-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16">
+<div class="flex-1 relative">
+<h2 class="font-display text-headline-lg-mobile md:text-[100px] leading-[0.9] uppercase mb-12 inline-block bg-black text-white px-6 py-4 transform -rotate-2 brutal-shadow relative z-20">THE INSIDE SCOOP</h2>
+<div class="relative inline-block w-full">
+<p class="font-body-lg text-[22px] font-bold leading-relaxed border-8 border-black p-8 brutal-shadow bg-primary-container text-black transform rotate-1 relative z-10">
+                    I prioritize hands-on, code-heavy problem-solving over pure theory. Building tools ranging from acoustic AI for municipal grids to real-time communication platforms.
+                </p>
+<div class="absolute -bottom-8 -right-4 md:-right-8 bg-black text-white border-4 border-white px-6 py-3 font-display text-[24px] md:text-[32px] uppercase transform rotate-12 brutal-shadow-white z-30">
+    BREAKING NEWS: SHIPPED
+</div>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-12 relative z-10">
+<!-- Comic Panel Experience Item -->
+<div class="border-8 border-black p-8 bg-white brutal-shadow relative transform rotate-2 hover:rotate-0 hover:z-30 transition-transform">
+<div class="absolute -top-6 -left-6 bg-primary-container text-black font-black border-4 border-black px-4 py-2 font-display text-[24px] uppercase transform -rotate-6 z-10 brutal-shadow">2023 - Present</div>
+<h3 class="font-headline-md text-[64px] uppercase mb-2 leading-none mt-4">Core Lead</h3>
+<p class="font-label-lg text-[32px] text-zinc-500 uppercase font-bold">Prarambh</p>
+<p class="font-body-md text-xl mt-4 font-bold border-t-4 border-black pt-4">Spearheading technical initiatives and leading a team of developers to build robust campus solutions.</p>
+</div>
+<div class="border-8 border-black p-8 bg-black text-white brutal-shadow-white relative transform -rotate-2 hover:rotate-0 hover:z-30 transition-transform">
+<div class="absolute -top-6 -right-6 bg-white text-black font-black border-4 border-black px-4 py-2 font-display text-[24px] uppercase transform rotate-6 z-10 brutal-shadow">2022 - 2023</div>
+<h3 class="font-headline-md text-[64px] uppercase mb-2 leading-none mt-4">Marketing</h3>
+<p class="font-label-lg text-[32px] text-zinc-400 uppercase font-bold">NMMUN</p>
+<p class="font-body-md text-xl mt-4 font-bold border-t-4 border-white pt-4">Drove digital engagement and managed technical infrastructure for large-scale Model UN events.</p>
+</div>
+</div>
+</div>
+<div class="torn-paper-bottom"></div>
+</flow-section>
+<!-- Section 3: Skills -->
+<flow-section id="skills" class="gsap-panel bg-primary-container py-64 px-margin-mobile md:px-margin-desktop relative z-30 crumpled-texture -mt-12">
+<div class="max-w-7xl mx-auto relative z-10">
+<h2 class="font-display text-headline-lg-mobile md:text-[160px] text-black uppercase text-center mb-24 filter drop-shadow-[8px_8px_0_#fff]">THE ARSENAL</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-12">
+<!-- Skill Panels -->
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-3 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">PYTHON</div>
+<div class="bg-black border-8 border-white text-white font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-4 brutal-shadow-white hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">C/C++</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-2 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">JAVA</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-3 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">REACT</div>
+<div class="bg-black border-8 border-white text-white font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-4 brutal-shadow-white hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">NODE.JS</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-1 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">ANGULAR.JS</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-3 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">SQL</div>
+<div class="bg-black border-8 border-white text-white font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-5 brutal-shadow-white hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">OPENCV</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-1 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">MEDIAPIPE</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-3 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">PANDAS</div>
+<div class="bg-black border-8 border-white text-white font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform -rotate-2 brutal-shadow-white hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">NUMPY</div>
+<div class="bg-white border-8 border-black text-black font-display text-[24px] md:text-[32px] uppercase flex items-center justify-center p-4 h-32 transform rotate-2 brutal-shadow hover:-translate-y-4 hover:scale-110 hover:z-30 transition-all cursor-crosshair">TENSORFLOW</div>
+</div>
+</div>
+<div class="torn-paper-bottom"></div>
+</flow-section>
+<!-- Section 4: Projects -->
+<flow-section id="projects" class="bg-black py-20 px-margin-mobile md:px-margin-desktop relative min-h-screen z-40 crumpled-texture -mt-16">
+<h2 class="font-display text-[60px] md:text-[120px] text-white uppercase mb-12 text-center border-b-8 border-white pb-4 inline-block mx-auto heavy-ink-text w-full">THE ARCHIVES</h2>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12 perspective-1000">
+<!-- Zine 1 -->
+<div class="w-full bg-white border-8 border-black p-8 brutal-shadow transform -rotate-2 hover:rotate-0 hover:z-50 transition-all duration-300 relative group crumpled-texture flex flex-col">
+<div class="absolute -top-6 -left-6 bg-primary-container text-black font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform -rotate-6 z-10 crumpled-texture">VOL. 01</div>
+<div class="w-full aspect-video bg-zinc-800 border-4 border-black mb-8 relative overflow-hidden"><img alt="CampusVault" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmf6y3KTMfyVB-A5snqqgYs2nGZTI0QsgnIIweVvugsl9QPMaJpKWSw7iKg_kcYxSggVCtGQpRRPB0YY7Kj7ptl7weKQM2zh760ipI7WLSrchmSCoGPJV6vFC7eB3TxmhFpb6hI1NLXbmjvZLsQcH_UZ8DBRUi3FJSf9XgFewl1PHjRxnhrVJs_nHRAuhEfT4QWXrZQNgBAejbHreMh7H6NobPVowvl3_ozuHZIJE2Qtb2xI9SLMhy0kW8NLk3N0c3wjvbA3VPTIM-"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">CampusVault</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">React 19</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Vite</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Tailwind</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Three.js</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Node.js</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Prisma</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">PostgreSQL</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">OpenAI</span>
+</div>
+<p class="font-body-md text-xl text-zinc-800 font-bold leading-tight max-w-2xl flex-grow">A secure, intelligent repository for campus resources with AI-driven search capabilities.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709/CampusVault" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary-container text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+<!-- Zine 2 -->
+<div class="w-full bg-primary-container border-8 border-black p-8 brutal-shadow transform rotate-1 hover:rotate-0 hover:z-50 transition-all duration-300 relative group z-10 crumpled-texture flex flex-col">
+<div class="absolute -top-6 right-6 bg-white text-black font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform rotate-6 z-10 crumpled-texture">VOL. 02</div>
+<div class="w-full aspect-video bg-zinc-200 border-4 border-black mb-8 relative overflow-hidden"><img alt="GRIND" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJBoh2BH1n7zc5wTCZ6EGZBEVDIoRv9T1DsViUnZ6iTc_Nwq-pIxk1DEAH24CNEtYUJnN-9V0Fo1Tf4ASNvJCA8qFFtsLPgX3thX2a68MCpgqRp3xZO21kaoMreXqegwbOY4eouNwIbNBcXlsecREG79Kc7nKNvivceq2SItd8tqcvUsPQNxetkdl8m3HK80f0cGfZSkuvNrM9wOjG1LWLLns1MF6uWi68kPlFx_sA50PLNCxg7ziSaYptLPvgmmTYuSC6IRLTVZC7"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">GRIND</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">Java</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">Spring Boot</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">MySQL</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">JS</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">Tailwind</span>
+</div>
+<p class="font-body-md text-xl text-black font-bold leading-tight max-w-2xl flex-grow">High-performance backend architecture designed for scale and relentless data processing.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709/Grind" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+<!-- Zine 3 -->
+<div class="w-full bg-white border-8 border-black p-8 brutal-shadow transform -rotate-1 hover:rotate-0 hover:z-50 transition-all duration-300 relative group z-10 crumpled-texture flex flex-col">
+<div class="absolute top-6 -left-8 bg-black text-white font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform -rotate-6 z-10">VOL. 03</div>
+<div class="w-full aspect-video bg-zinc-900 border-4 border-black mb-8 relative overflow-hidden"><img alt="Real-Time Chat" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzW-Ao9oameE_NwGh2S4Rdgh9qjjhzK8vFizMSN1Zal_xzd0k3WVlABgNsiyTpeJFPAAbXdT9gz9WE7NTrN8_HyXRvW2cN5JPTc85mSRZkpEvK_729xocV-X3rrF9u2dvjYmnvYHGccfzi9WAEnEVZzaGj-WyIIvee7R8w5Yz1CuvLfies0xcFZZsQRWb3OJY3IZAAXalhhFH1YEmR9vgJJrEYVu2j6RWJHJJjj_6IuDIVnRXPAQB9GWN3LV45pEmRbVrNdhGeK2ty"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">Real-Time Chat</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">React</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Node.js</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Socket.io</span>
+</div>
+<p class="font-body-md text-xl text-zinc-800 font-bold leading-tight max-w-2xl flex-grow">Instantaneous communication platform built on bidirectional event-based communication.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary-container text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+<!-- Zine 4 -->
+<div class="w-full bg-primary-container border-8 border-black p-8 brutal-shadow transform rotate-2 hover:rotate-0 hover:z-50 transition-all duration-300 relative group z-10 crumpled-texture flex flex-col">
+<div class="absolute -top-6 right-6 bg-white text-black font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform -rotate-6 z-10 crumpled-texture">VOL. 04</div>
+<div class="w-full aspect-video bg-zinc-200 border-4 border-black mb-8 relative overflow-hidden"><img alt="Gesture Control" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3wHii2MWA5w4GO7oiW9YdlfyNhBWIXbSdtlF2QgHgMHUu_06Iv0XAWw4E4fxQkgFCZKdeSdxdJrsLtrPmdp9gD7eG5faY8LU1cs5umJBKNQ0h0YYqqaX1Ss3NvObwMkVcH1i1rA8fjbZsGSnCKIA3RdolOLkR_BkQBoj_P_q0gHAzmSJXNNa5aAz0UDEZA0XuCmLF7Mr_q4LjaoBMW7Hg-JeoKHfeIGj7wMsLgucpKiJo7v8pMmtl4bZPoDdrYrDkq_nmFN1UaO9_"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">Gesture Control</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">Python</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">OpenCV</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">MediaPipe</span>
+<span class="bg-white text-black px-3 py-2 font-caption text-[14px] uppercase font-black">pycaw</span>
+</div>
+<p class="font-body-md text-xl text-black font-bold leading-tight max-w-2xl flex-grow">Computer vision interface allowing volume manipulation through physical hand gestures.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+<!-- Zine 5 -->
+<div class="w-full bg-white border-8 border-black p-8 brutal-shadow transform -rotate-1 hover:rotate-0 hover:z-50 transition-all duration-300 relative group z-10 crumpled-texture flex flex-col">
+<div class="absolute top-6 -left-8 bg-black text-white font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform rotate-6 z-10">VOL. 05</div>
+<div class="w-full aspect-video bg-zinc-900 border-4 border-black mb-8 relative overflow-hidden"><img alt="Elastic Inventory" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSJPmvt4HIRLkIlE-c0umyImiqQkK37VqJOv2-TKv65XvRynEBhZaSfAHqN8g9XzkT04qD1V29P_5sxCxGsyqpX4rbz8fEmrbZyxYkkipyNaQUmc-T45fiJjw1yrMN-kvuKW6WVajCnjoXC1WDX7Qor7n_y1BSlaoCA1S3vVzgH32mq52or3r5Kz3njkiNosOFjKiJ3Scn7C-ZqdSPlQKlPqVbhm-qAS4D_T1n6lppnIVDfQRl2DoX_if4wKmHyEHk8J4g5WdY43vS"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">Elastic Inventory</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Server-Side</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Client Frontend</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Predictive Algos</span>
+</div>
+<p class="font-body-md text-xl text-zinc-800 font-bold leading-tight max-w-2xl flex-grow">Decoupled architecture utilizing predictive algorithms for dynamic resource allocation.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709/Inventory-management-with-elasticity" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary-container text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+<!-- Zine 6 -->
+<div class="w-full bg-primary-container border-8 border-black p-8 brutal-shadow transform rotate-1 hover:rotate-0 hover:z-50 transition-all duration-300 relative group z-10 crumpled-texture flex flex-col">
+<div class="absolute top-6 -left-8 bg-black text-white font-display text-[32px] border-4 border-black px-6 py-2 brutal-shadow transform -rotate-6 z-10">VOL. 06</div>
+<div class="w-full aspect-video bg-zinc-900 border-4 border-black mb-8 relative overflow-hidden"><img alt="GauSetu" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUiIwjoZBFcMOWiIrx-SE-uV9qPXyIxToNNv71pqnjvTaby5DsuX_RYT0mlLsiwtS_NU_fLGeftBb7Gn1VbOxlxHTIa2pCd08SBRCtGf0m8NIuqQQvO2OTmUfTCpJ_BowUXTgg6tV1086qwh7hivFyl9mhk4bRK0hrvDfJWNCA3YVtaI7RUIYMX94Cuw0GQLAepaQ5WASrWAmzN1LudfArsvE60HFoG4Bg1gRRWopCJfui8XZBY4IMgYL7xn_-3JrcixS8v-K4UJty"/></div>
+<h3 class="font-display text-[48px] md:text-[64px] text-black uppercase leading-none mb-4">GauSetu</h3>
+<div class="flex gap-4 flex-wrap mb-6">
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Agritech</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Computer Vision</span>
+<span class="bg-black text-white px-3 py-2 font-caption text-[14px] uppercase font-black">Cattle Biometrics</span>
+</div>
+<p class="font-body-md text-xl text-zinc-800 font-bold leading-tight max-w-2xl flex-grow">Agricultural technology leveraging advanced biometrics for decentralized livestock tracking.</p>
+<div class="mt-8 pt-6 border-t-4 border-black">
+    <a href="https://github.com/Atharva0709/GauSetu" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-black font-display text-[32px] px-6 py-2 border-4 border-black brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all uppercase">More Info &rarr;</a>
+</div>
+</div>
+</div>
+<div class="torn-paper-bottom"></div>
+</flow-section>
+<!-- Section 5: Contact -->
+<flow-section id="contact" class="bg-white pt-40 pb-20 px-margin-mobile md:px-margin-desktop relative z-50 crumpled-texture -mt-20">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 items-start">
+<div class="flex-1 relative">
+<h2 class="font-display text-[60px] md:text-[120px] leading-[0.75] text-black uppercase mb-8 heavy-ink-text z-10 relative">LET'S<br/><span class="text-primary-container block mt-4">COLLABORATE</span></h2>
+<div class="bg-black text-white p-8 border-8 border-black transform -rotate-2 brutal-shadow z-20 relative">
+<ul class="flex flex-col gap-6">
+<li class="flex items-center gap-6">
+<span class="material-symbols-outlined text-white text-5xl">mail</span>
+<a class="font-display text-[24px] md:text-[32px] uppercase hover:text-primary-container transition-colors break-all underline decoration-4 underline-offset-4" href="mailto:khandelwalatharva0709@gmail.com" target="_blank">EMAIL</a>
+</li>
+<li class="flex items-center gap-6">
+<span class="material-symbols-outlined text-white text-5xl">code</span>
+<a class="font-display text-[24px] md:text-[32px] uppercase hover:text-primary-container transition-colors underline decoration-4 underline-offset-4" href="https://github.com/atharva0709" target="_blank" rel="noopener noreferrer">GITHUB</a>
+</li>
+<li class="flex items-center gap-6">
+<span class="material-symbols-outlined text-white text-5xl">work</span>
+<a class="font-display text-[24px] md:text-[32px] uppercase hover:text-primary-container transition-colors underline decoration-4 underline-offset-4" href="https://linkedin.com/in/atharva0709" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="flex-1 w-full z-10 relative">
+<form class="bg-white p-8 border-8 border-black brutal-shadow transform rotate-1 mt-12 md:mt-0 crumpled-texture">
+<h3 class="font-display text-[48px] text-black uppercase mb-6 border-b-8 border-black pb-4 leading-none">SEND A TRANSMISSION</h3>
+<div class="flex flex-col gap-6">
+<div class="flex flex-col">
+<label class="font-display text-[24px] uppercase text-black mb-2">NAME</label>
+<input id="contact-name" class="border-8 border-black p-3 font-body-lg text-xl bg-white text-black placeholder-zinc-500 focus:outline-none focus:border-primary-container focus:shadow-[8px_8px_0px_0px_#ff5625] transition-all rounded-none" placeholder="NAME" type="text" required/>
+</div>
+<div class="flex flex-col">
+<label class="font-display text-[24px] uppercase text-black mb-2">EMAIL</label>
+<input id="contact-email" class="border-8 border-black p-3 font-body-lg text-xl bg-white text-black placeholder-zinc-500 focus:outline-none focus:border-primary-container focus:shadow-[8px_8px_0px_0px_#ff5625] transition-all rounded-none" placeholder="EMAIL" type="email" required/>
+</div>
+<div class="flex flex-col">
+<label class="font-display text-[24px] uppercase text-black mb-2">MESSAGE</label>
+<textarea id="contact-message" class="border-8 border-black p-3 font-body-lg text-xl bg-white text-black placeholder-zinc-500 focus:outline-none focus:border-primary-container focus:shadow-[8px_8px_0px_0px_#ff5625] transition-all rounded-none resize-none" placeholder="MESSAGE" rows="4" required></textarea>
+</div>
+<button id="contact-submit" class="mt-4 bg-primary-container text-black font-display text-[36px] uppercase py-4 border-8 border-black brutal-shadow hover:translate-x-2 hover:translate-y-2 hover:shadow-none transition-all active:scale-95 leading-none crumpled-texture" type="button">INITIATE CONTACT</button>
+</div>
+</form>
+</div>
+</div>
+</flow-section>
+<!-- Footer -->
+<footer class="w-full py-12 px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8 bg-black border-t-8 border-white crumpled-texture z-50 relative">
+<div class="font-display text-[80px] text-white leading-none">ATHARVA</div>
+<div class="font-display text-[24px] uppercase text-zinc-400">©2024 ATHARVA KHANDELWAL - ALL RIGHTS RESERVED</div>
+<div class="flex gap-6">
+<a class="font-display text-[24px] uppercase text-white hover:text-primary-container transition-all cursor-pointer underline decoration-2 underline-offset-4" href="https://github.com/atharva0709" target="_blank" rel="noopener noreferrer">GITHUB</a>
+<a class="font-display text-[24px] uppercase text-white hover:text-primary-container transition-all cursor-pointer underline decoration-2 underline-offset-4" href="https://linkedin.com/in/atharva0709" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+<a class="font-display text-[24px] uppercase text-white hover:text-primary-container transition-all cursor-pointer underline decoration-2 underline-offset-4" href="#" target="_blank" rel="noopener noreferrer">TWITTER</a>
+<a class="font-display text-[24px] uppercase text-white hover:text-primary-container transition-all cursor-pointer underline decoration-2 underline-offset-4" href="#" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+</div>
+</footer>
+</flow-art>
+<script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    let mm = gsap.matchMedia();
+
+    mm.add("(min-width: 768px)", () => {
+        let panels = gsap.utils.toArray(".gsap-panel");
+
+        panels.forEach((panel, i) => {
+          ScrollTrigger.create({
+            trigger: panel,
+            start: "top top",
+            pin: true,
+            pinSpacing: false,
+            end: () => "+=" + panel.offsetHeight,
+            id: "panel-" + i,
+          });
+        });
+    });
+
+    // Contact Form Logic
+    const submitBtn = document.getElementById('contact-submit');
+    if (submitBtn) {
+        submitBtn.addEventListener('click', async () => {
+            const name = document.getElementById('contact-name').value;
+            const email = document.getElementById('contact-email').value;
+            const message = document.getElementById('contact-message').value;
+
+            if (!name || !email || !message) {
+                alert("Please fill in all fields before submitting.");
+                return;
+            }
+
+            const originalText = submitBtn.innerText;
+            submitBtn.innerText = "SENDING...";
+            submitBtn.disabled = true;
+
+            try {
+                // Call our local backend service
+                const response = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, message })
+                });
+
+                if (response.ok) {
+                    alert("Transmission received! I will get back to you shortly.");
+                    document.getElementById('contact-name').value = '';
+                    document.getElementById('contact-email').value = '';
+                    document.getElementById('contact-message').value = '';
+                } else {
+                    alert("Transmission failed. Please try again or use the email link directly.");
+                }
+            } catch (err) {
+                console.error(err);
+                alert("Connection to backend server failed. Make sure the backend service is running!");
+            } finally {
+                submitBtn.innerText = originalText;
+                submitBtn.disabled = false;
+            }
+        });
+    }
+</script>
+</body></html>
