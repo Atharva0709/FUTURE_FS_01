@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vijay Tailor's - Boutique Custom Tailoring in Indore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fff8f5",
+                      "surface-container": "#f5ece7",
+                      "on-secondary-fixed": "#271900",
+                      "secondary-container": "#fec657",
+                      "inverse-surface": "#34302c",
+                      "outline-variant": "#d9c1c1",
+                      "on-primary-fixed": "#3e030e",
+                      "on-primary-fixed-variant": "#772f37",
+                      "on-secondary-fixed-variant": "#5d4200",
+                      "surface-container-low": "#fbf2ed",
+                      "on-surface-variant": "#544343",
+                      "on-surface": "#1e1b18",
+                      "on-secondary-container": "#735200",
+                      "surface-tint": "#95464d",
+                      "on-tertiary-fixed": "#1c1c17",
+                      "tertiary-fixed": "#e6e2da",
+                      "surface-container-high": "#efe6e2",
+                      "surface": "#fff8f5",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#2f0007",
+                      "on-tertiary-container": "#908e87",
+                      "surface-variant": "#e9e1dc",
+                      "inverse-primary": "#ffb2b6",
+                      "on-primary-container": "#ce747b",
+                      "primary-container": "#4e0f19",
+                      "tertiary": "#13130e",
+                      "on-tertiary-fixed-variant": "#484741",
+                      "primary-fixed-dim": "#ffb2b6",
+                      "outline": "#867273",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#ffdea6",
+                      "secondary": "#7b5800",
+                      "surface-container-highest": "#e9e1dc",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "surface-dim": "#e1d8d4",
+                      "secondary-fixed-dim": "#f5be4f",
+                      "on-background": "#1e1b18",
+                      "primary-fixed": "#ffdadb",
+                      "on-error": "#ffffff",
+                      "background": "#fff8f5",
+                      "inverse-on-surface": "#f8efea",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#c9c6bf",
+                      "tertiary-container": "#282722",
+                      "antique-gold": "#C8962A"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "section-padding": "80px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "DM Sans"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "label-sm": [
+                              "DM Sans"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "DM Sans"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "56px",
+                              {
+                                      "lineHeight": "64px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              },
+              "animation": {
+                'fade-up': 'fadeUp 0.8s ease-out forwards',
+                'marquee': 'marquee 25s linear infinite',
+              },
+              "keyframes": {
+                fadeUp: {
+                  '0%': { opacity: '0', transform: 'translateY(20px)' },
+                  '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+                marquee: {
+                  '0%': { transform: 'translateX(0%)' },
+                  '100%': { transform: 'translateX(-100%)' },
+                }
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.surface-bright');
+            color: theme('colors.on-surface');
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 50;
+            mix-blend-mode: multiply;
+        }
+        .heritage-card {
+            background-color: theme('colors.surface-bright');
+            border: 1px solid theme('colors.antique-gold');
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary {
+            background-color: theme('colors.primary');
+            color: theme('colors.secondary-fixed');
+            border: 1px solid theme('colors.primary');
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: theme('colors.primary-container');
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: theme('colors.antique-gold');
+            border: 1px solid theme('colors.antique-gold');
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background-color: rgba(200, 150, 42, 0.05);
+        }
+        .gold-divider {
+            height: 1px;
+            background-color: theme('colors.antique-gold');
+            position: relative;
+            width: 100%;
+            margin: 40px 0;
+        }
+        .gold-divider::after {
+            content: '◆';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: theme('colors.antique-gold');
+            font-size: 12px;
+            background-color: theme('colors.surface-bright');
+            padding: 0 10px;
+        }
+        .input-floating {
+            border: none;
+            border-bottom: 1px solid theme('colors.outline');
+            background: transparent;
+            border-radius: 0;
+            padding: 12px 0;
+            font-family: theme('fontFamily.body-lg');
+        }
+        .input-floating:focus {
+            box-shadow: none;
+            border-bottom-color: theme('colors.primary');
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md pt-20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/95 dark:bg-primary/95 backdrop-blur-md border-b border-outline-variant dark:border-primary-container shadow-sm">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md italic text-primary dark:text-secondary-fixed" href="#">Vijay Tailor's</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors duration-300" href="#services">Services</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors duration-300" href="#specialties">Specialties</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors duration-300" href="#process">Process</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors duration-300" href="#reviews">Reviews</a>
+</div>
+<a class="hidden md:inline-flex items-center justify-center px-6 py-2 bg-primary text-on-primary font-label-sm uppercase tracking-wider rounded-DEFAULT hover:bg-primary-container transition-colors scale-95 active:scale-90 transition-transform" href="#contact">Book Now</a>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- 1. HERO SECTION -->
+<section class="min-h-[90vh] flex flex-col md:flex-row items-stretch pt-8 md:pt-0">
+<div class="w-full md:w-1/2 flex flex-col justify-center px-gutter md:px-12 lg:px-24 py-16 animate-fade-up">
+<div class="inline-flex items-center space-x-2 bg-primary-fixed-dim/20 text-primary px-4 py-1.5 rounded-full w-max mb-8 border border-primary/10">
+<span class="w-1.5 h-1.5 rounded-full bg-antique-gold"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Est. 2006 · Indore</span>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-[64px] md:leading-[72px] text-primary mb-6">
+                    Bespoke Elegance,<br/>Handcrafted for You.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-md">
+                    Experience the finest in ladies' ethnic wear. From intricate designer blouses to majestic lehengas, perfectly tailored to your measurements.
+                </p>
+<div class="flex flex-wrap gap-4 mb-16">
+<a class="btn-primary font-label-sm text-label-sm uppercase tracking-widest px-8 py-4 rounded-DEFAULT" href="#contact">Book Appointment</a>
+<a class="btn-secondary font-label-sm text-label-sm uppercase tracking-widest px-8 py-4 rounded-DEFAULT" href="#services">View Services</a>
+</div>
+<div class="grid grid-cols-3 gap-6 pt-8 border-t border-outline-variant/40">
+<div>
+<div class="font-headline-md text-headline-md text-primary mb-1">18+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Years Crafting</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary mb-1">5k+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Happy Clients</div>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary mb-1">100%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Custom Fit</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative bg-primary flex items-center justify-center p-8 overflow-hidden min-h-[500px]">
+<!-- Subtle gold pattern overlay via pseudo-element conceptually -->
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-secondary-fixed via-transparent to-transparent"></div>
+<div class="absolute inset-0 border-[16px] border-surface-bright/5 m-8 pointer-events-none"></div>
+<div class="relative w-full max-w-md aspect-[3/4] z-10 border border-antique-gold/30 shadow-2xl p-2 bg-surface-bright/5 backdrop-blur-sm">
+<img alt="Vijay Tailor's Shop Front" class="w-full h-full object-cover rounded-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMPMoYwHkssCfxRCqyhxFpZ1xCU3tDr59z61O9aXbjuwNeU2kWLmQX_7UqVWxBFFRLcuB6mb5FDtSeKKYPVwX2HcgUPbaFygNe1sHQtBcMvrKD9brbSMTjYgdXi_2xkGM94MloQV_vF77tniQNKrjUQVtjAK8s-3iiddQfHdX-yUPOdJUvVZmPaY-vrKwDbiAS88xOxBZqAGJW1TsU3otAzeO33TqNU8atGhQQ7v-wb2qcDsDpDoBlm7aNHyTU09GeoCjNHETnnBA"/>
+</div>
+</div>
+</section>
+<!-- 2. MARQUEE STRIP -->
+<div class="bg-primary text-secondary-fixed py-4 overflow-hidden flex whitespace-nowrap border-y border-antique-gold/20">
+<div class="animate-marquee flex gap-8 items-center font-label-sm text-label-sm uppercase tracking-[0.2em]">
+<span>Designer Blouse</span> <span class="text-antique-gold">✦</span>
+<span>Suit Specialist</span> <span class="text-antique-gold">✦</span>
+<span>Anarkali</span> <span class="text-antique-gold">✦</span>
+<span>Lehenga Choli</span> <span class="text-antique-gold">✦</span>
+<span>Palazzo</span> <span class="text-antique-gold">✦</span>
+<span>Pant</span> <span class="text-antique-gold">✦</span>
+<span>Sharara</span> <span class="text-antique-gold">✦</span>
+<span>Skirt</span> <span class="text-antique-gold">✦</span>
+<!-- Duplicate for seamless loop -->
+<span>Designer Blouse</span> <span class="text-antique-gold">✦</span>
+<span>Suit Specialist</span> <span class="text-antique-gold">✦</span>
+<span>Anarkali</span> <span class="text-antique-gold">✦</span>
+<span>Lehenga Choli</span> <span class="text-antique-gold">✦</span>
+</div>
+<div class="animate-marquee flex gap-8 items-center font-label-sm text-label-sm uppercase tracking-[0.2em] ml-8">
+<span>Palazzo</span> <span class="text-antique-gold">✦</span>
+<span>Pant</span> <span class="text-antique-gold">✦</span>
+<span>Sharara</span> <span class="text-antique-gold">✦</span>
+<span>Skirt</span> <span class="text-antique-gold">✦</span>
+</div>
+</div>
+<!-- 3. SERVICES SECTION -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto" id="services">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg md:text-[48px] text-primary mb-4">Our Craftsmanship</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Meticulous attention to detail across a wide range of traditional and contemporary silhouettes.</p>
+<div class="gold-divider w-24 mx-auto mt-8"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Service Cards -->
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">styler</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Designer Blouse</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Intricate back patterns, perfect bust fit, and custom embroidery detailing.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">apparel</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Suit Stitching</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Salwar kameez, patiala, and straight-cut suits tailored to elegant perfection.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">dry_cleaning</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Anarkali</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Flowing, majestic kalis with perfect bodice fitting for a regal appearance.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">checkroom</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Lehenga Choli</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Bridal and party wear lehengas with secure waistbands and elegant can-can.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">accessibility_new</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Palazzo &amp; Pant</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Modern bottom wear offering comfort without compromising on crisp tailoring.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="heritage-card p-10 group hover:-translate-y-1 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'FILL' 0;">family_restroom</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Sharara &amp; Skirt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Voluminous ethnic skirts and shararas with perfect ghera and finishing.</p>
+<div class="w-0 h-[2px] bg-antique-gold group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</section>
+<!-- 4. ABOUT SECTION -->
+<section class="py-section-padding bg-surface-container-low border-y border-outline-variant/30" id="about">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -inset-4 border border-antique-gold/40 z-0 hidden md:block"></div>
+<div class="relative z-10 p-2 bg-surface-bright border border-outline-variant shadow-lg">
+<img alt="Master Tailor at Sewing Machine" class="w-full h-auto object-cover grayscale-[20%] sepia-[10%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl8v17R989MnV-s06SK5K_3aiZ1_7oRqZAg_7UKF86jChBwshO28yVUeSrvC6xSTlcYBk_9C9ceJP-f9VafZzmwlyTFGBhOsHCB8pSO2lfyHEiBVLeUsuAVeC8KgO0dLMI-yPOjMqqWaVY-Sc1ls8lsvHIuikRrpSPrjzyq9t0tn32Q4nwPplwkt8fIA8VcZ5zqoP7B-jey5gNPH3_A0cpLcjTpjDCAF6Kit7bZI2NORih_KHan_UqQySz92_YD5AZc3yxDYXjimY"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-6 -right-6 w-24 h-24 border-b-2 border-r-2 border-antique-gold z-20 hidden md:block"></div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<span class="absolute -top-10 -left-6 text-9xl font-headline-md text-secondary-fixed opacity-10 pointer-events-none select-none">2006</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6 relative z-10">A Legacy of Threads<br/>&amp; Tradition</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Since our establishment in Indore, Vijay Tailor's has been synonymous with precision, elegance, and an unwavering commitment to the art of ladies' tailoring. We understand that every fabric tells a story, and our stitches ensure that story is told beautifully.
+                    </p>
+<ul class="space-y-6">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-antique-gold mt-1 mr-4" style="font-variation-settings: 'FILL' 1;">verified</span>
+<div>
+<h4 class="font-headline-md text-[20px] leading-tight text-primary mb-1">Master Craftsmanship</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Over 18 years of specialized experience in complex ethnic silhouettes.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-antique-gold mt-1 mr-4" style="font-variation-settings: 'FILL' 1;">straighten</span>
+<div>
+<h4 class="font-headline-md text-[20px] leading-tight text-primary mb-1">Bespoke Measurements</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Exact fittings ensuring comfort and flattering drapes for every body type.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-antique-gold mt-1 mr-4" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<div>
+<h4 class="font-headline-md text-[20px] leading-tight text-primary mb-1">Timely Delivery</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Committed schedules, especially for crucial bridal and festive wear.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container w-full py-section-padding border-t border-primary-container">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-8">
+<div class="font-headline-md text-headline-md text-secondary-fixed italic">Vijay Tailor's</div>
+<div class="flex flex-col items-center gap-4">
+<ul class="flex flex-wrap justify-center gap-6">
+<li>
+<a class="font-body-md text-body-md text-outline-variant hover:text-secondary-fixed-dim transition-colors" href="#">Since 2006 ✦</a>
+</li>
+</ul>
+</div>
+<div class="font-body-md text-body-md text-outline-variant text-center md:text-right">
+                © 2024 Vijay Tailor's. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple script to handle fade-up on scroll for elements not in initial view
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = "1";
+                        entry.target.style.transform = "translateY(0)";
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.heritage-card, section h2').forEach(el => {
+                el.style.opacity = "0";
+                el.style.transform = "translateY(20px)";
+                el.style.transition = "opacity 0.6s ease-out, transform 0.6s ease-out";
+                observer.observe(el);
+            });
+        });
+    </script>
+</body></html>
